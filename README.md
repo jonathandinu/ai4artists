@@ -413,6 +413,8 @@ Multi-View Stereo](https://demuc.de/papers/schoenberger2016mvs.pdf): prior work 
 * [NVIDIA AI Demos](https://www.nvidia.com/en-us/research/ai-demos/)
 * [ClipDrop](https://clipdrop.co/) and [cleanup.pictures](https://cleanup.pictures/)
 
+
+* [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - A code-first drawing protocol and player for replayable whiteboard explanations, with model-output comparisons; new generation needs API keys.
 ## Artists
 
 A non-exhaustive list of people doing interesting things at the intersection of art, ML, and design.
